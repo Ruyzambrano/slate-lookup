@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <style>
+    body { font-family: system-ui, sans-serif; font-size: 13px; padding: 12px; width: 320px; }
+    input { width: 100%; padding: 6px; margin-bottom: 8px; box-sizing: border-box; }
+    button { padding: 6px 10px; cursor: pointer; }
+    .card { border: 1px solid #ddd; border-radius: 6px; padding: 10px; margin-top: 10px; }
+    .badge { display: inline-block; padding: 2px 6px; border-radius: 4px; font-size: 11px; margin-right: 4px; }
+    .green { background: #d4edda; color: #155724; }
+    .yellow { background: #fff3cd; color: #856404; }
+    .red { background: #f8d7da; color: #721c24; }
+    #keySetup, #main { display: none; }
+    .result-item { padding: 6px 0; border-bottom: 1px solid #eee; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h3>Slate Lookup</h3>
+
+  <div id="keySetup">
+    <p>Paste your free Companies House API key to get started.</p>
+    <input id="apiKeyInput" placeholder="Companies House API key" />
+    <button id="saveKeyBtn">Save & validate</button>
+    <p id="keyStatus"></p>
+  </div>
+
+  <div id="main">
+    <input id="searchInput" placeholder="Company name or number" />
+    <button id="searchBtn">Search</button>
+    <div id="results"></div>
+  </div>
+
+  <script type="module" src="sidepanel.js"></script>
+</body>
+</html>
